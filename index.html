@@ -40,6 +40,11 @@
     .shots { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 62%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 8px; }
     .shots figure { scroll-snap-align: center; }
   }
+  .feature { display: grid; grid-template-columns: 1.3fr 1fr; gap: 28px; align-items: center; margin-top: 44px; background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 18px; }
+  .feature img { width: 100%; height: auto; border-radius: 16px; display: block; }
+  .feature h2 { font-size: 26px; line-height: 1.2; margin: 0 0 8px; }
+  .feature p { margin: 0; }
+  @media (max-width: 700px) { .feature { grid-template-columns: none; } .feature div { padding: 0 6px 8px; } }
   .points { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 36px; }
   @media (max-width: 640px) { .points { grid-template-columns: none; } }
   .point { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px 20px; }
@@ -69,6 +74,14 @@
     <figure><img src="images/2-chores-on-things.jpg" alt="Chores shown on the things they belong to" loading="lazy"><figcaption>Chores live on the things they belong to</figcaption></figure>
     <figure><img src="images/3-today.jpg" alt="Today's few chores" loading="lazy"><figcaption>Just what you've got in you today</figcaption></figure>
     <figure><img src="images/6-shopping-list.jpg" alt="The shared shopping list" loading="lazy"><figcaption>One shared shopping list</figcaption></figure>
+  </section>
+
+  <section class="feature">
+    <img src="images/sim-chore.jpg" alt="A sim scrubbing the stove in the little house" width="800" height="600" loading="lazy">
+    <div>
+      <h2>Tick it off, and your sim does it</h2>
+      <p>Clean the stove and your sim walks over and scrubs it, right there in the house, so everyone sees what got done. The rest of the time they just live there: reading, watching TV, going to bed.</p>
+    </div>
   </section>
 
   <section class="points">
