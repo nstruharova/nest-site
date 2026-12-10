@@ -48,6 +48,7 @@
   .points { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 36px; }
   @media (max-width: 640px) { .points { grid-template-columns: none; } }
   .point { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px 20px; }
+  .point img { display: block; width: 100%; aspect-ratio: 1240 / 830; object-fit: cover; object-position: top; border-radius: 12px; border: 1px solid var(--line); margin-bottom: 14px; }
   .point h2 { font-size: 19px; margin: 0 0 4px; }
   .point p { margin: 0; }
   .again { text-align: center; margin-top: 44px; }
@@ -85,10 +86,10 @@
   </section>
 
   <section class="points">
-    <div class="point"><h2>Fair, not a competition</h2><p>Turns go to whoever has done the least lately, and bigger jobs count for more. Time away never counts against you.</p></div>
-    <div class="point"><h2>Decided together</h2><p>Changing how often a chore comes round, or how big it is, is a suggestion the house agrees on.</p></div>
-    <div class="point"><h2>Thanks, not blame</h2><p>Tick a chore off and your sim acts it out for everyone to see. Then you can thank each other.</p></div>
-    <div class="point"><h2>Shopping together</h2><p>One list for the whole house, with widgets to add things in a tap.</p></div>
+    <div class="point"><img src="images/card-fair.jpg" alt="Chores marked Sam's turn" loading="lazy"><h2>Fair, not a competition</h2><p>Turns go to whoever has done the least lately, and bigger jobs count for more. Time away never counts against you.</p></div>
+    <div class="point"><img src="images/card-decided.jpg" alt="Alex suggests a chore is a big job, and the house picks how big" loading="lazy"><h2>Decided together</h2><p>Changing how often a chore comes round, or how big it is, is a suggestion the house agrees on.</p></div>
+    <div class="point"><img src="images/card-thanks.jpg" alt="Chores Sam did, each with a Thanks button" loading="lazy"><h2>Thanks, not blame</h2><p>Tick a chore off and your sim acts it out for everyone to see. Then you can thank each other.</p></div>
+    <div class="point"><img src="images/card-shop.jpg" alt="The shared shopping list, with who added what" loading="lazy"><h2>Shopping together</h2><p>One list for the whole house, with widgets to add things in a tap.</p></div>
   </section>
 
   <div class="again">
